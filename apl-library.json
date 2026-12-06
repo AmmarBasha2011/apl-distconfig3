@@ -1,0 +1,20 @@
+{
+  "name": "distconfig3",
+  "package": "distconfig3",
+  "version": "1.0.0",
+  "title": "مكتبة distconfig3 — مكتبة distconfig للغة APL للغة APL",
+  "description": "مكتبة distconfig للغة APL. كلمات عربية للغة APL تلف حزمة distconfig.",
+  "entry": "distconfig3_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "distconfig3"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "distconfig3"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-distconfig3"
+}
